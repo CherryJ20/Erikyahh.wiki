@@ -12,3 +12,11 @@ Answer 2 (+20): Your words are as dashing as your love for I
 
 Answer 3 (-10):
 
+
+> "Doth thee findeth solace in the quiet moments of life, 'r doth thee seeketh the company of lively conv'rsation?"
+
+Answer 1 (+10): 
+
+Answer 2 (+20):
+
+Answer 3 (-10):
