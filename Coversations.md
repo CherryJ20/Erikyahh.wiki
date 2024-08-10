@@ -8,7 +8,7 @@ For the characters
 
 Answer 1 (+10): Thy w'rds art so alluring, with such a most wondrous passion!
 
-Answer 2 (+20): Your words are as dashing as your love for I
+Answer 2 (+20): Such passionate w'rds from such an inspiring poet, thy w'rk endues me most wondrous joy almost as much as thy presence
 
 Answer 3 (-10): Wow so skibidi!
 
