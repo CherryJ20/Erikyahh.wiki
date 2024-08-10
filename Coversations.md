@@ -21,10 +21,10 @@ Answer 3 (-10): i seek 10 hours a day of fanum tax
 
 > "Ah, radiant soul! Gaze upon my unmatched brilliance, for none can rival my charm. The stars themselves bow to my splendor, yet even they are humbled by your presence."
 
-Answer 1 (+10):
+Answer 1 (+10): Thy words are kind, though I’m not sure I’m quite worthy of such praise. I’m simply pleased to be here and enjoy thy company.
 
-Answer 2 (+20):
+Answer 2 (+20): Ah, most gracious flatterer! Thou dost weave words as fine as any tapestry, yet thy praise doth pale 'fore thine own humility. Though the stars may bow in awe, 'tis thy generous heart that doth shine brightest in mine eyes. Verily, I am touched by thine eloquence, and honored by thy presence.
 
-Answer 3 (-10): what the sigma?? are you rizzmaxxing right now??
+Answer 3 (-10): Uh, thanks, I guess. I’m just here and, well, I’m not really sure what to say. The stars are nice, I suppose.
 
 >
