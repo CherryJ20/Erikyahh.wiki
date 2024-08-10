@@ -29,8 +29,18 @@ Answer 3 (-10): Uh, thanks, I guess. I’m just here and, well, I’m not really
 
 > "Pray tell, what is it in life that dost bring thee the most joy and maketh thy heart to sing?"
 
-Answer 1 (+10): 
+Answer 1 (+10): Well, I find joy in small things, like a sunny day or a kind word. It’s these little moments that make me happiest and bring a smile to my face.
+
+Answer 2 (+20): Verily, 'tis the simple pleasures and the love of those near and dear that bringeth me the most joy. The gentle embrace of nature, the warmth of true companionship, and the sweet harmony of shared laughter all maketh my heart to sing.
+
+Answer 3 (-10): Reels, Shorts, and skibidi toilet.
+
+> "Pray, if thou couldst journey to any place in the world, be it of times past or present, whither wouldst thou go and for what reason?'
+
+Answer 1 (+10):
 
 Answer 2 (+20):
 
-Answer 3 (-10): Reels, Shorts, and skibidi toilet.
+Answer 3 (-10):
+
+>
