@@ -27,4 +27,10 @@ Answer 2 (+20): Ah, most gracious flatterer! Thou dost weave words as fine as an
 
 Answer 3 (-10): Uh, thanks, I guess. I’m just here and, well, I’m not really sure what to say. The stars are nice, I suppose.
 
->
+> "Pray tell, what is it in life that dost bring thee the most joy and maketh thy heart to sing?"
+
+Answer 1 (+10): 
+
+Answer 2 (+20):
+
+Answer 3 (-10): Reels, Shorts, and skibidi toilet.
