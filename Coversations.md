@@ -4,8 +4,11 @@ For the characters
 
 > "Shall I compare thee to a summer’s day? Thou art more lovely and more temperate, and infinitely more enchanting to behold."
 
+> "Ah, radiant soul! Gaze upon my unmatched brilliance, for none can rival my charm. The stars themselves bow to my splendor, yet even they are humbled by your presence."
+
 Answer 1 (+10):
 
 Answer 2 (+20): Your words are as dashing as your love for I
 
 Answer 3 (-10):
+
