@@ -6,6 +6,6 @@ For the characters
 
 Answer 1 (+10):
 
-Answer 2 (+20):
+Answer 2 (+20): Your words are as dashing as your love for I
 
 Answer 3 (-10):
