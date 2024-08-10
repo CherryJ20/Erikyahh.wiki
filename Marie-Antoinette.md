@@ -44,3 +44,5 @@ Answer 1 (+10): I wish for the common folk to learn to be grateful for all we pr
 Answer 2 (+20): I would wish for my own life to be changed, to have a elegant queen by my side to rule.
 
 Answer 3 (-10): I feel as if the rich have too much greed, there is so much more they can do for their people.
+
+> 
