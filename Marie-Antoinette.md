@@ -39,8 +39,8 @@ Answer 3 (-10): nothing, most consider me to be an incredibly boring person as I
 
 > If you could change one thing about the world, what would it be and why? 
 
-Answer 1 (+10): 
+Answer 1 (+10): I wish for the common folk to learn to be grateful for all we provide for them.
 
-Answer 2 (+20): 
+Answer 2 (+20): I would wish for my own life to be changed, to have a elegant queen by my side to rule.
 
-Answer 3 (-10)
+Answer 3 (-10): I feel as if the rich have too much greed, there is so much more they can do for their people.
