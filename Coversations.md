@@ -6,11 +6,11 @@ For the characters
 
 > "Ah, radiant soul! Gaze upon my unmatched brilliance, for none can rival my charm. The stars themselves bow to my splendor, yet even they are humbled by your presence."
 
-Answer 1 (+10):
+Answer 1 (+10): Thy w'rds art so alluring, with such a most wondrous passion!
 
 Answer 2 (+20): Your words are as dashing as your love for I
 
-Answer 3 (-10):
+Answer 3 (-10): Wow so skibidi!
 
 
 > "Doth thee findeth solace in the quiet moments of life, 'r doth thee seeketh the company of lively conv'rsation?"
