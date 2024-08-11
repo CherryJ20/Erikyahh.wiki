@@ -1,3 +1,5 @@
+# Genghis Khan
+
 > In your view, what makes a strong and enduring alliance, and how do you ensure loyalty and respect in your relationships?
 
 Answer 1 (+10): Remembering an action committed in anger is an action doomed to failure.
