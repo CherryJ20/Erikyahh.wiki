@@ -29,7 +29,7 @@ Answer 3 (-10): Hold your friends close, your enemies closer.
 
 > When faced with a situation requiring difficult decisions, how do you discern between personal ambition and the greater good, and what principles guide you in making such choices?
 
-Answer 1 (+10):
+Answer 1 (+10): Depending on what the situation asks for, if necessary I can put my personal ambition aside for the greater good but keep them in mind when making decisions
 
 Answer 2 (+20):
 
