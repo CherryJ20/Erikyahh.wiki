@@ -34,10 +34,10 @@ Answer 2 (+20):
 Answer 3 (-10):
 
 
-> In times of great upheaval and change, how do you balance the need for strength with the necessity of empathy, and how do you ensure that both are applied wisely?
+> How many marriages should one aspire to have?
 
-Answer 1 (+10):
+Answer 1 (+10): as many as the heart desires.
 
-Answer 2 (+20):
+Answer 2 (+20): 
 
-Answer 3 (-10):
+Answer 3 (-10): Monogamy
