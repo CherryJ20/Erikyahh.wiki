@@ -36,8 +36,8 @@ Answer 3 (-10):
 
 > How many marriages should one aspire to have?
 
-Answer 1 (+10): as many as the heart desires.
+Answer 1 (+10): As many as the heart desires.
 
-Answer 2 (+20): “One arrow alone can be easily broken, but many arrows are indestructible.”
+Answer 2 (+20): One arrow alone can be easily broken, but many arrows are indestructible.
 
 Answer 3 (-10): Monogamy
