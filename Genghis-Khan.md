@@ -38,6 +38,6 @@ Answer 3 (-10):
 
 Answer 1 (+10): as many as the heart desires.
 
-Answer 2 (+20): 
+Answer 2 (+20): “One arrow alone can be easily broken, but many arrows are indestructible.”
 
 Answer 3 (-10): Monogamy
