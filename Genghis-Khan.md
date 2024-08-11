@@ -20,7 +20,8 @@ Answer 3 (-10): Honesty, love and appreciation for the peace in the world.
 
 Answer 1 (+10): 
 
-Answer 2 (+20):
+Answer 2 (+20): Man’s highest joy is in victory: to conquer one’s enemies; to pursue them; to deprive them of their possessions; to make their beloved weep; to ride on their horses; and to embrace their wives and daughters.
+
 
 Answer 3 (-10): Hold your friends close, your enemies closer.
 
