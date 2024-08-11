@@ -45,4 +45,10 @@ Answer 2 (+20): I would wish for my own life to be changed, to have a elegant qu
 
 Answer 3 (-10): I feel as if the rich have too much greed, there is so much more they can do for their people.
 
-> 
+> Pray tell, what noble pursuits or interests dost thou hold dear, and how dost they reflect upon thy character and aspirations?
+
+Answer 1 (+10): I enjoy reading historical novels and dabbling in painting. It’s a pleasant way to spend my time, and it shows that I have a mild interest in history and creativity.
+
+Answer 2 (+20): I enjoy basking around in my free time, I simply don't need to reflect on my own character, as I already have the finest reflection I could need. The reflection of my face against my golden crown.
+
+Answer 3 (-10): I like to give to the poor, and do of charity work. I believe us royals and the common folk deserve equal treatment.
